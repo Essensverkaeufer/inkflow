@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+__pycache__/
+attachments/
+shared/
+library-files/
+*.goodnotes
+!public/InkFlow-Test-2.goodnotes
+*.zip
+.env*
